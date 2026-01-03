@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f4f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: white;
+      width: 320px;
+      padding: 25px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      margin: 8px 0;
+      color: #333;
+    }
+
+    p {
+      margin: 6px 0;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <img id="photo" class="profile-img" />
+
+    <h2 id="name"></h2>
+    <p><strong>Roll Number:</strong> <span id="roll"></span></p>
+    <p><strong>Department:</strong> <span id="dept"></span></p>
+  </div>
+
+  <script>
+    // JSON Object
+    const student = {
+      name: "gopalakrishna",
+      rollNumber: "2400039071",
+      department: "Computer Science",
+      profileImage: "https://via.placeholder.com/150"
+    };
+
+    // Displaying Data
+    document.getElementById("name").textContent = student.name;
+    document.getElementById("roll").textContent = student.rollNumber;
+    document.getElementById("dept").textContent = student.department;
+    document.getElementById("photo").src = student.profileImage;
+  </script>
+
+</body>
+</html>
